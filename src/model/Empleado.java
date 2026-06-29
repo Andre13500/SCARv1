@@ -1,7 +1,7 @@
 package model;
 
 import java.util.Date;
-
+//empleado
 public class Empleado {
     private int idEmpleado;
     private int idArea;
